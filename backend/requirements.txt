@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+pydantic
+sqlalchemy
+psycopg2-binary
+python-multipart
+aiofiles
+pytest
+pyngrok
+transformers
+accelerate
+peft
+safetensors
+datasets
